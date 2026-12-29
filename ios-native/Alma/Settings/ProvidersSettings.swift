@@ -91,6 +91,7 @@ struct ProviderKind: Identifiable, Hashable, Sendable {
         ProviderKind(id: "gemini", name: "Google Gemini", type: "google", baseURL: ""),
         ProviderKind(id: "deepseek", name: "DeepSeek", type: "deepseek", baseURL: "https://api.deepseek.com"),
         ProviderKind(id: "openrouter", name: "OpenRouter", type: "openrouter", baseURL: "https://openrouter.ai/api/v1"),
+        ProviderKind(id: "aimlapi", name: "AI/ML API", type: "custom", baseURL: "https://api.aimlapi.com/v1"),
         ProviderKind(id: "moonshot", name: "Moonshot", type: "moonshot", baseURL: "https://api.moonshot.cn/v1"),
         ProviderKind(id: "aihubmix", name: "AiHubMix", type: "aihubmix", baseURL: "https://api.inferera.com/v1"),
         ProviderKind(id: "zai-coding-plan", name: "Z.AI Coding Plan", type: "zai-coding-plan", baseURL: "https://api.z.ai/api/coding/paas/v4"),

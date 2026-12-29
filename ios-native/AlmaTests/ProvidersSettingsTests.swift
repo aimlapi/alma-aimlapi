@@ -53,6 +53,18 @@ final class ProvidersSettingsTests: XCTestCase {
         XCTAssertEqual(custom["apiFormat"]?.string, "openai-responses")
     }
 
+    func testAIMLAPIIsAnOpenAICompatiblePreset() throws {
+        let kind = try XCTUnwrap(ProviderKind.predefined.first { $0.id == "aimlapi" })
+        XCTAssertEqual(kind.name, "AI/ML API")
+        let b = kind.createBody(name: kind.name, apiKey: " k \n", baseURL: kind.baseURL, apiFormat: "")
+        XCTAssertEqual(b["id"]?.string, "aimlapi")
+        XCTAssertEqual(b["type"]?.string, "custom")
+        XCTAssertEqual(b["apiKey"]?.string, "k")
+        XCTAssertEqual(b["baseURL"]?.string, "https://api.aimlapi.com/v1", "the key goes to AI/ML API's own host only")
+        XCTAssertEqual(b["apiFormat"]?.string, "openai-chat")
+        XCTAssertFalse(ProviderKind.offered(existing: [try provider(#"{"id":"aimlapi","type":"custom"}"#)]).contains { $0.id == "aimlapi" })
+    }
+
     func testOfferedSkipsTheOnesSetUpButAlwaysCustom() throws {
         let existing = try [provider(#"{"id":"openai","type":"openai"}"#), provider(#"{"id":"c9","type":"custom"}"#)]
         let offered = ProviderKind.offered(existing: existing)

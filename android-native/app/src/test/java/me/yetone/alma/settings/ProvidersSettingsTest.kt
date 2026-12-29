@@ -78,6 +78,17 @@ class ProvidersSettingsTest {
         assertEquals("ollama", ProviderKind.predefined.first { it.id == "ollama" }.createBody("Ollama", "", "", "")["apiKey"]?.string)
     }
 
+    @Test fun aimlapiIsAnOpenAiCompatiblePreset() {
+        val kind = ProviderKind.predefined.first { it.id == "aimlapi" }
+        assertEquals("AI/ML API", kind.name)
+        val b = kind.createBody(kind.name, " k ", kind.baseURL, "")
+        assertEquals("aimlapi", b["id"]?.string)
+        assertEquals("custom", b["type"]?.string)
+        assertEquals("k", b["apiKey"]?.string)
+        assertEquals("https://api.aimlapi.com/v1", b["baseURL"]?.string) // the key goes to AI/ML API's own host only
+        assertEquals("openai-chat", b["apiFormat"]?.string)
+    }
+
     @Test fun addNeedsANameAKeyAndAnAddressWhereTheyApply() {
         val openai = ProviderKind.predefined.first { it.id == "openai" }
         assertFalse(ProviderKind.canAdd(openai, "", "", openai.baseURL))

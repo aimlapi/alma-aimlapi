@@ -3555,6 +3555,7 @@
         "kimiCodingPlan": "Kodlama planınızdaki Kimi modelleri",
         "opencodeGo": "OpenCode Go aboneliğinizdeki modeller",
         "openrouter": "Tek API anahtarıyla yüzlerce model",
+        "aimlapi": "Tek API anahtarıyla OpenAI, Anthropic, Google ve diğerlerinin modelleri",
         "azure": "Microsoft Azure üzerindeki OpenAI modelleri",
         "copilot": "GitHub Copilot aboneliğinizdeki modeller",
         "claudeSubscription": "Pro veya Max aboneliğinizdeki Claude modelleri",

@@ -3558,6 +3558,7 @@
                 "kimiCodingPlan": "Kimi models in your coding plan",
                 "opencodeGo": "Models in your OpenCode Go subscription",
                 "openrouter": "Hundreds of models with one API key",
+                "aimlapi": "Models from OpenAI, Anthropic, Google and more with one API key",
                 "azure": "OpenAI models on Microsoft Azure",
                 "copilot": "Models in your GitHub Copilot subscription",
                 "claudeSubscription": "Claude models in your Pro or Max subscription",

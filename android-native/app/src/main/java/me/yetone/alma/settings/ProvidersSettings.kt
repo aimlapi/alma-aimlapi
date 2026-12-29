@@ -140,6 +140,7 @@ internal data class ProviderKind(
             ProviderKind("gemini", "Google Gemini", "google", ""),
             ProviderKind("deepseek", "DeepSeek", "deepseek", "https://api.deepseek.com"),
             ProviderKind("openrouter", "OpenRouter", "openrouter", "https://openrouter.ai/api/v1"),
+            ProviderKind("aimlapi", "AI/ML API", "custom", "https://api.aimlapi.com/v1"),
             ProviderKind("moonshot", "Moonshot", "moonshot", "https://api.moonshot.cn/v1"),
             ProviderKind("aihubmix", "AiHubMix", "aihubmix", "https://api.inferera.com/v1"),
             ProviderKind("zai-coding-plan", "Z.AI Coding Plan", "zai-coding-plan", "https://api.z.ai/api/coding/paas/v4"),
